@@ -29,7 +29,7 @@
 | [`suverse-agent-assistant`](https://github.com/sudzikcoin/suverse-agent-assistant) | MCP for AI agents: find a local business, see prices and availability, open a booking |
 | [`suverse-mcp`](https://github.com/sudzikcoin/suverse-mcp) | `@suverselabs/mcp-server` — 15 pay-per-call tools for Claude, paid automatically in USDC via x402 |
 | [`cosmos-pay`](https://github.com/sudzikcoin/cosmos-pay) | x402 payments for Cosmos SDK chains (Noble, Osmosis, Cosmos Hub) — verified on Noble testnet |
-| [`iosix-pt30-protocol`](https://github.com/sudzikcoin/iosix-pt30-protocol) | Reverse-engineered protocol of the IOSiX PT30 OBD-II/J1939 truck dongle |
+| [`iosix-pt30-protocol`](https://github.com/sudzikcoin/iosix-pt30-protocol) | Reverse-engineered protocol of the IOSiX ELD OBD-II/J1939 truck dongle |
 | [`suverse-node`](https://github.com/sudzikcoin/suverse-node) | Share a computer's spare compute and get paid per minute in USDC |
 
 ### Stack
